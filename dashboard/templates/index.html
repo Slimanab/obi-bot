@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>OBI Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>🤖 OBI Dashboard</h1>
+
+{% if bot.user %}
+<p><b>Bot:</b> {{ bot.user }}</p>
+<p><b>Servers:</b> {{ bot.guilds | length }}</p>
+{% else %}
+<p>⏳ Starting bot...</p>
+{% endif %}
+
+<hr>
+
+<h3>📤 Send Message</h3>
+<input id="channel" placeholder="Channel ID">
+<br><br>
+<input id="msg" placeholder="Message">
+<br><br>
+<button onclick="send()">Send</button>
+
+<hr>
+
+<button onclick="shutdown()">🛑 Stop Bot</button>
+
+<script>
+async function send() {
+    await fetch("/api/send-message", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({
+            channel_id: document.getElementById("channel").value,
+            message: document.getElementById("msg").value
+        })
+    });
+}
+
+async function shutdown() {
+    await fetch("/api/shutdown", {method: "POST"});
+}
+</script>
+
+</body>
+</html>

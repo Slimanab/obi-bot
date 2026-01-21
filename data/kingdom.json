@@ -1,0 +1,116 @@
+{
+  "players": {
+    "918571793919377458": {
+      "gold": 166,
+      "inventory": {
+        "wheat": 5,
+        "corn": 0,
+        "rice": 0
+      },
+      "planting": [
+        {
+          "crop": "wheat",
+          "ready_at": 1760240171
+        },
+        {
+          "crop": "rice",
+          "ready_at": 1760240720
+        },
+        {
+          "crop": "corn",
+          "ready_at": 1760240491
+        }
+      ],
+      "defense": 1,
+      "castle": 1,
+      "alliance": null,
+      "last_daily": ""
+    },
+    "1181005537211580439": {
+      "gold": 200,
+      "inventory": {
+        "wheat": 0,
+        "corn": 0,
+        "rice": 0
+      },
+      "planting": [],
+      "defense": 0,
+      "castle": 1,
+      "alliance": null,
+      "last_daily": ""
+    },
+    "1036054389460303873": {
+      "gold": 250,
+      "inventory": {
+        "wheat": 0,
+        "corn": 0,
+        "rice": 0
+      },
+      "planting": [],
+      "defense": 0,
+      "castle": 1,
+      "alliance": null,
+      "last_daily": ""
+    },
+    "1185753080248148032": {
+      "gold": 250,
+      "inventory": {
+        "wheat": 0,
+        "corn": 0,
+        "rice": 0
+      },
+      "planting": [],
+      "defense": 0,
+      "castle": 1,
+      "alliance": null,
+      "last_daily": ""
+    },
+    "1330936304782938122": {
+      "gold": 250,
+      "inventory": {
+        "wheat": 0,
+        "corn": 0,
+        "rice": 0
+      },
+      "planting": [],
+      "defense": 0,
+      "castle": 1,
+      "alliance": null,
+      "last_daily": ""
+    }
+  },
+  "alliances": {},
+  "pending_alliance": {},
+  "market": {
+    "base": {
+      "wheat": 12,
+      "corn": 18,
+      "rice": 22
+    },
+    "price": {
+      "wheat": 11,
+      "corn": 18,
+      "rice": 22
+    }
+  },
+  "crops_def": {
+    "wheat": {
+      "name": "قمح",
+      "grow_min": 5,
+      "sell": 10,
+      "seed": 5
+    },
+    "corn": {
+      "name": "ذرة",
+      "grow_min": 8,
+      "sell": 16,
+      "seed": 8
+    },
+    "rice": {
+      "name": "أرز",
+      "grow_min": 12,
+      "sell": 22,
+      "seed": 11
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>الميمبرز</h2>
+<table border="1" cellpadding="5">
+    <tr>
+        <th>الاسم</th>
+        <th>ID</th>
+        <th>Roles</th>
+    </tr>
+    {% for member in members %}
+    <tr>
+        <td>{{ member.name }}#{{ member.discriminator }}</td>
+        <td>{{ member.id }}</td>
+        <td>{{ member.roles|join(", ") }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}

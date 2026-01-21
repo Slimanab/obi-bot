@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Whois Lookup</h2>
+
+<form method="post">
+    <label>UID الشخص:</label>
+    <input type="text" name="user_id" required>
+    <button type="submit">ابحث</button>
+</form>
+
+{% if user_info %}
+<h3>نتائج البحث:</h3>
+<ul>
+    <li>الاسم: {{ user_info.name }}#{{ user_info.discriminator }}</li>
+    <li>ID: {{ user_info.id }}</li>
+    <li>Roles: {{ user_info.roles|join(", ") }}</li>
+</ul>
+{% endif %}
+{% endblock %}

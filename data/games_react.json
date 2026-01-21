@@ -1,0 +1,33 @@
+{
+  "enabled": false,
+  "channel_id": 1426616459777540238,
+  "time_limit": 25,
+  "pack": "emoji",
+  "packs": {
+    "emoji": {
+      "pack": "emoji",
+      "items": [
+        [
+          "🍎",
+          "apple"
+        ],
+        [
+          "🐶",
+          "dog"
+        ],
+        [
+          "🚗",
+          "car"
+        ],
+        [
+          "🎮",
+          "game"
+        ],
+        [
+          "🌙",
+          "moon"
+        ]
+      ]
+    }
+  }
+}

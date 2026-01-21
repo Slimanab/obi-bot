@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OBI Bot Web Control</title>
+<style>
+    body { font-family: Arial, sans-serif; background: #1e1e1e; color: white; text-align: center; }
+    button { margin: 5px; padding: 10px 20px; font-size: 16px; cursor: pointer; border: none; border-radius: 5px; }
+    .play { background: #4CAF50; }
+    .pause { background: #f0ad4e; }
+    .skip { background: #2196F3; }
+    .stop { background: #f44336; }
+    input[type="text"] { padding: 8px; width: 300px; border-radius: 5px; border: none; margin-right: 10px; }
+</style>
+</head>
+<body>
+<h1>OBI Bot Web Control</h1>
+
+<div>
+    <input type="text" id="songInput" placeholder="Song URL or keywords">
+    <button class="play" onclick="playSong()">Play</button>
+</div>
+
+<div>
+    <button class="pause" onclick="pauseSong()">Pause</button>
+    <button class="skip" onclick="skipSong()">Skip</button>
+    <button class="stop" onclick="stopSong()">Stop</button>
+</div>
+
+<script>
+async function playSong() {
+    const song = document.getElementById("songInput").value;
+    if (!song) return alert("Enter a song URL or search term");
+    const res = await fetch("/play", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ song })
+    });
+    const data = await res.json();
+    alert(`Playing: ${data.song}`);
+}
+
+async function pauseSong() {
+    const res = await fetch("/pause", { method: "POST" });
+    const data = await res.json();
+    alert("Paused");
+}
+
+async function skipSong() {
+    const res = await fetch("/skip", { method: "POST" });
+    const data = await res.json();
+    alert("Skipped");
+}
+
+async function stopSong() {
+    const res = await fetch("/stop", { method: "POST" });
+    const data = await res.json();
+    alert("Stopped and queue cleared");
+}
+</script>
+</body>
+</html>
